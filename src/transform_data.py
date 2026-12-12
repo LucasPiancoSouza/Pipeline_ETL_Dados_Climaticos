@@ -85,7 +85,7 @@ def normalize_datetime_columns(df:pd.DataFrame, columns_names: list[str]) -> pd.
     logging.info("Colunas de datetime normalizadas com sucesso.")
     return df
 
-def data_transformation():
+def data_transformations():
     print("Iniciando a transformação dos dados...")
     df = create_dataframe(path_name)
     df = normalize_weather_columns(df)
