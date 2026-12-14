@@ -13,7 +13,7 @@ load_dotenv(env_path)
 user = os.getenv("user")
 password = os.getenv("password")
 database = os.getenv("database")
-host = "postgres"
+host = "host.docker.internal"  # Use "host.docker.internal" para acessar o host a partir do contêiner Docker
 
 def get_engine():
     if password is None:

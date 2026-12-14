@@ -67,6 +67,10 @@ with psycopg2.connect(
 ) as connection:
     with connection.cursor() as cursor:
         cursor.execute(
+            "ALTER TABLE IF EXISTS public.sp_weather "
+            "ADD COLUMN IF NOT EXISTS wind_gust DOUBLE PRECISION"
+        )
+        cursor.execute(
             sql.SQL("GRANT USAGE, CREATE ON SCHEMA public TO {}").format(
                 sql.Identifier(etl_user)
             )
@@ -82,4 +86,4 @@ with psycopg2.connect(
             )
         )
 
-print("ETL PostgreSQL role and database are ready.")
+print("ETL PostgreSQL role, database, and weather schema are ready.")
