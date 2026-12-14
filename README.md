@@ -114,7 +114,6 @@ Arquivos locais como `.env`, logs e configurações do Airflow não devem ser ve
 
 - Docker Desktop com Docker Compose v2;
 - chave da API OpenWeather;
-- pelo menos 4 GB de memória disponível para o Docker.
 
 ## Configuração
 
